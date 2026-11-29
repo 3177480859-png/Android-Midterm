@@ -26,7 +26,7 @@ NotePadLite/
 ├─ app/src/main/res/   布局、菜单、主题、values-night
 ├─ docs/screenshots/   README 截图
 ├─ README.md / README.pdf / README.docx
-└─ NotePadLite.zip     完整源码压缩包（本仓库根目录）
+└─ （完整项目已在仓库中，可在 GitHub 页面 Code → Download ZIP 下载）
 ```
 
 ## 构建运行
@@ -43,6 +43,6 @@ adb install -r app/build/outputs/apk/debug/app-debug.apk
 
 - 详细 README：[NotePadLite/README.md](NotePadLite/README.md)
 - 实验报告：见 `NotePadLite/README.pdf` 及提交包中的实验报告
-- 源码压缩包：[NotePadLite.zip](NotePadLite.zip)
+- 下载完整项目：GitHub 页面右上角 **Code → Download ZIP**
 
 > 说明：GitHub 仓库名仅支持 ASCII 字符，原定的中文名“Android期中”已自动调整为 `Android-Midterm`。

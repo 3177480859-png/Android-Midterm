@@ -42,7 +42,7 @@ adb install -r app/build/outputs/apk/debug/app-debug.apk
 ## 文档
 
 - 详细 README：[NotePadLite/README.md](NotePadLite/README.md)
-- 实验报告：见 `NotePadLite/README.pdf` 及提交包中的实验报告
+- 实验报告：见提交包中的《NotePad记事本应用_期中实验报告》（未放入源码仓库）
 - 下载完整项目：GitHub 页面右上角 **Code → Download ZIP**
 
 > 说明：GitHub 仓库名仅支持 ASCII 字符，原定的中文名“Android期中”已自动调整为 `Android-Midterm`。

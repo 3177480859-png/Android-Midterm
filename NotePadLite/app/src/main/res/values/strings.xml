@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">NotePad 记事本</string>
+    <string name="list_title">我的笔记</string>
+    <string name="search_hint">搜索标题或内容</string>
+    <string name="empty_title">还没有笔记</string>
+    <string name="empty_hint">点击右下角的 + 记录第一条笔记</string>
+    <string name="editor_title">编辑笔记</string>
+    <string name="new_note">新建笔记</string>
+    <string name="note_title_hint">标题</string>
+    <string name="note_content_hint">开始记录…</string>
+    <string name="category_label">分类</string>
+    <string name="action_save">保存</string>
+    <string name="action_share">分享</string>
+    <string name="action_delete">删除</string>
+    <string name="action_sort">排序</string>
+    <string name="action_export">导出</string>
+    <string name="action_settings">设置</string>
+    <string name="settings_title">设置</string>
+    <string name="sort_section">笔记排序</string>
+    <string name="sort_by">排序字段</string>
+    <string name="sort_modified">按修改时间</string>
+    <string name="sort_created">按创建时间</string>
+    <string name="sort_title">按标题</string>
+    <string name="sort_asc">升序排列（旧的在前面）</string>
+    <string name="appearance_section">外观</string>
+    <string name="theme_color">主题配色</string>
+    <string name="dark_mode">深色模式</string>
+    <string name="about_section">关于</string>
+    <string name="about_app">NotePad 记事本</string>
+    <string name="about_desc">移动软件开发期中实验\n基于 ContentProvider + SQLite 的本地笔记应用</string>
+    <string name="about_version">版本 1.0</string>
+    <string name="fab_new_note">新建笔记</string>
+    <string name="note_list">笔记列表</string>
+</resources>

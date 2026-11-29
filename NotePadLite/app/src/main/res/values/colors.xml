@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="white">#FFFFFFFF</color>
+    <color name="black">#FF000000</color>
+
+    <!-- 主题配色：靛蓝 -->
+    <color name="brand_indigo">#3F51B5</color>
+    <color name="brand_indigo_dark">#303F9F</color>
+    <color name="brand_indigo_container">#E8EAF6</color>
+    <color name="brand_indigo_on_container">#1A237E</color>
+
+    <!-- 主题配色：青碧 -->
+    <color name="brand_teal">#00796B</color>
+    <color name="brand_teal_dark">#004D40</color>
+    <color name="brand_teal_container">#E0F2F1</color>
+    <color name="brand_teal_on_container">#00332E</color>
+
+    <!-- 主题配色：暖橙 -->
+    <color name="brand_orange">#EF6C00</color>
+    <color name="brand_orange_dark">#E65100</color>
+    <color name="brand_orange_container">#FFF3E0</color>
+    <color name="brand_orange_on_container">#BF360C</color>
+
+    <!-- 主题配色：玫瑰 -->
+    <color name="brand_rose">#C2185B</color>
+    <color name="brand_rose_dark">#880E4F</color>
+    <color name="brand_rose_container">#FCE4EC</color>
+    <color name="brand_rose_on_container">#880E4F</color>
+
+    <!-- 笔记分类色 -->
+    <color name="cat_default">#78909C</color>
+    <color name="cat_work">#1E88E5</color>
+    <color name="cat_study">#43A047</color>
+    <color name="cat_life">#FB8C00</color>
+    <color name="cat_idea">#8E24AA</color>
+
+    <color name="ic_launcher_background">#3F51B5</color>
+</resources>

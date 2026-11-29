@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.NotePad.Base" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/brand_indigo</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorPrimaryContainer">@color/brand_indigo_container</item>
+        <item name="colorOnPrimaryContainer">@color/brand_indigo_on_container</item>
+        <item name="colorSecondary">@color/brand_indigo</item>
+        <item name="android:statusBarColor">@color/brand_indigo_dark</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+
+    <style name="Theme.NotePad.Indigo" parent="Theme.NotePad.Base" />
+
+    <style name="Theme.NotePad.Teal" parent="Theme.NotePad.Base">
+        <item name="colorPrimary">@color/brand_teal</item>
+        <item name="colorPrimaryContainer">@color/brand_teal_container</item>
+        <item name="colorOnPrimaryContainer">@color/brand_teal_on_container</item>
+        <item name="colorSecondary">@color/brand_teal</item>
+        <item name="android:statusBarColor">@color/brand_teal_dark</item>
+    </style>
+
+    <style name="Theme.NotePad.Orange" parent="Theme.NotePad.Base">
+        <item name="colorPrimary">@color/brand_orange</item>
+        <item name="colorPrimaryContainer">@color/brand_orange_container</item>
+        <item name="colorOnPrimaryContainer">@color/brand_orange_on_container</item>
+        <item name="colorSecondary">@color/brand_orange</item>
+        <item name="android:statusBarColor">@color/brand_orange_dark</item>
+    </style>
+
+    <style name="Theme.NotePad.Rose" parent="Theme.NotePad.Base">
+        <item name="colorPrimary">@color/brand_rose</item>
+        <item name="colorPrimaryContainer">@color/brand_rose_container</item>
+        <item name="colorOnPrimaryContainer">@color/brand_rose_on_container</item>
+        <item name="colorSecondary">@color/brand_rose</item>
+        <item name="android:statusBarColor">@color/brand_rose_dark</item>
+    </style>
+
+    <!-- 设置页的分组标题 -->
+    <style name="TextAppearance.NotePad.Section" parent="TextAppearance.Material3.TitleSmall">
+        <item name="android:textColor">?attr/colorPrimary</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+</resources>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 深色模式下的浅色容器改为深色，保证文字对比度 -->
+    <color name="brand_indigo_container">#1A237E</color>
+    <color name="brand_indigo_on_container">#E8EAF6</color>
+    <color name="brand_teal_container">#00332E</color>
+    <color name="brand_teal_on_container">#E0F2F1</color>
+    <color name="brand_orange_container">#4E2600</color>
+    <color name="brand_orange_on_container">#FFE0B2</color>
+    <color name="brand_rose_container">#4A0024</color>
+    <color name="brand_rose_on_container">#FCE4EC</color>
+</resources>
